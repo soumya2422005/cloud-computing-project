@@ -6,7 +6,7 @@
 
 ## 1. High-Level Design (HLD) System Architecture
 
-PixelForge follows an enterprise **3-Tier Cloud Architecture** separating presentation, business compute logic, and persistence layers.
+PixelForge follows an enterprise **3-Tier Cloud Architecture** separating presentation, business compute logic, and persistence layers..
 
 ```mermaid
 flowchart TD
